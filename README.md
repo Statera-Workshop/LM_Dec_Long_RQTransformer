@@ -1,10 +1,3 @@
-<!-- PAI-SG-LINKS:BEGIN -->
-## Project Links
-
-- [Project Portal](https://statera-workshop.github.io/#repo-lm_dec_long_rqtransformer)
-- [Statera Workshop Portal](https://statera-workshop.github.io/)
-<!-- PAI-SG-LINKS:END -->
-
 # LM_Dec_Long_RQTransformer
 
 RQTransformer - Long family, decoder-only byte-level language model, standardised in the Statera Working Group Language Model library.
@@ -32,6 +25,8 @@ All models share one protocol: 256-byte vocabulary, dim 512, 6 layers, 8 heads x
 - Causality check: pass (largest change of earlier outputs 0.0e+00)
 - Overfit check (4 x 256 bytes): 5.711 -> 0.001 nats, pass
 - LM-02 enwik8 (200M tokens): valid 2.022 / test 2.012 bits per byte
+- LM-02 enwik8 (200M tokens, seed 2): valid 2.019 / test 2.004 bits per byte
+- LM-02 enwik8 (200M tokens, seed 3): valid 2.020 / test 2.005 bits per byte
 - LM-02 enwik8 (1B tokens): valid 1.782 / test 1.778 bits per byte
 - Peak GPU memory at length 2048 (batch 1): train 209 MB, inference 87 MB
 - Peak GPU memory at length 8192 (batch 1): train 899 MB, inference 196 MB
